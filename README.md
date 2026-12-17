@@ -1,8 +1,8 @@
 # Bigol Eid
 
-SOC engineer trainee at Xpand CS in Cairo. I work on IDS/IPS monitoring, endpoint security and vulnerability assessment, and I write findings up for technical and non-technical readers.
+Computer science graduate from Cairo University, currently on Xpand's SOC Engineer Program in Cairo. I write findings up for both technical and non-technical readers, which is the part of the work I enjoy most.
 
-I am on Xpand's SOC Engineer Program. It covers SIEM, EDR/NDR/XDR, threat intelligence and vulnerability management. Before it I did blue team work at CyberX World and a security engineering traineeship with DEPI.
+The programme covers SIEM, EDR/NDR/XDR, threat intelligence and vulnerability management. Before it I did a security engineering traineeship with DEPI and a one-month cybersecurity internship at CyberX World.
 
 ### What is here
 
